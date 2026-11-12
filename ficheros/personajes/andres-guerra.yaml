@@ -274,3 +274,43 @@ estados:
     sonido:
       tipo: "No repetir"
       fotogramas: [5]
+
+  ataque-normal-2:
+    bucle: "Sin bucle"
+    rectangulos:
+      - - posX: 52
+          posY: 27
+          ancho: 27
+          alto: 73
+          ataque: 0
+      - - posX: 55
+          posY: 27
+          ancho: 28
+          alto: 73
+          ataque: 0
+        - posX: 76
+          posY: 76
+          ancho: 19
+          alto: 7
+          ataque: 3
+          bajo: false
+      - - posX: 55
+          posY: 27
+          ancho: 28
+          alto: 73
+          ataque: 0
+        - posX: 76
+          posY: 76
+          ancho: 19
+          alto: 7
+          ataque: 3
+          bajo: false
+      - - posX: 54
+          posY: 27
+          ancho: 29
+          alto: 73
+          ataque: 0
+    fotogramas: [0,0,0,0,1,1,2,2,2,2,2,2,3,3,3,3,3,3]
+    sonido:
+      tipo: "No repetir"
+      fotogramas: [5]
