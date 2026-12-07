@@ -5,7 +5,7 @@
 #include <string>
 
 /*
-    Esta clase define animaciones que empiezan siendo inifinitamente
+    Esta clase define animaciones que empiezan siendo infinitamente
     pequeñas (ni se ven) y se agrandan hasta conseguir
     alcanzar su tamaño original, para luego hacerse otra vez más pequeñas tras
     esperar un rato teniendo el tamaño original
@@ -53,8 +53,6 @@ class AnimacionAgrandable : public Animacion {
         std::shared_ptr<Animacion> clonar();
 
         // Dibuja la animación agrandable, aunque puede parecer que no se dibuja si
-        // la escala es 0 y es infinitamente pequeña
+        // la escala es 0
         void draw(sf::RenderTarget& target, sf::RenderStates states) const;
-
 };
-

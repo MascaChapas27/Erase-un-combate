@@ -59,6 +59,7 @@ class Animacion : public sf::Drawable {
         void setOrigen(sf::Vector2f origen);
 
         // Establece la rotación del sprite en grados sexagesimales
+        // (no radianes)
         void setRotacion(double angulo);
 
         // Establece el color de la animación
